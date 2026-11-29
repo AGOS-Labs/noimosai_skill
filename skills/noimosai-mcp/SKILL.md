@@ -17,6 +17,8 @@ For a specified operation use the matching tool from the active connection. Sche
 
 When the matching tool is unclear, use `search_tools` with a short capability in the user's language. Omit credentials and record contents. Set `readOnly` for data reads. Use `source` to distinguish workspace, connected and external data. If the chosen tool requires a connected provider, read the relevant account's connection state with `list_integrations`. Use `chat` for Office files, article drafts, social copy and research that spans several tools.
 
+A compact connection (URL `https://mcp.noimosai.com/mcp?tools=compact`, or `NOIMOS_MCP_TOOLS=compact` for the local server) lists only `search_tools`, `run_tool`, `wait_for_tool_result`, `chat`, `wait_for_chat`, `creative_studio` and `get_session_messages`. There, call every other tool named in this guide through `run_tool` with its exact name and arguments. Searches are free there; search a tool's exact name to read its full description and input schema before its first `run_tool` call, and follow its approval rules.
+
 Return generated social copy from `posts` in the chat response. Call `post` in draft mode when the user asks to save the draft in the workspace.
 
 When a call returns `status: "running"`, follow the returned `nextActions` for the same run. `chat` and `creative_studio` use `wait_for_chat` with `executionId`. A catalog tool uses `wait_for_tool_result` with `requestId` and `workspaceId`. A test of a saved agent started by `run_agent` uses `get_agent_run` with its `executionId`. These are reads. Calling the starting tool again creates separate work.
