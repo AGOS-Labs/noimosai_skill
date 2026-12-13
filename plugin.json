@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "noimosai",
-  "version": "1.0.0",
-  "description": "Ask NoimosAI to research, create finished media, draft content, and schedule approved posts in your Marketing Workspace.",
+  "version": "1.1.0",
+  "description": "End-to-end AI marketing & creative studio: make UGC video ads, AI presenter clips, images, research, analytics, CRM, and approved social posts in your NoimosAI Workspace.",
   "author": {
     "name": "AGOS Labs",
     "url": "https://noimosai.com"
@@ -10,5 +10,5 @@
   "homepage": "https://noimosai.com",
   "repository": "https://github.com/AGOS-Labs/noimosai_skill",
   "license": "Apache-2.0",
-  "keywords": ["marketing", "social-media", "seo", "analytics", "content", "noimosai"]
+  "keywords": ["marketing", "video-ads", "ugc", "creative-studio", "social-media", "seo", "analytics", "content", "noimosai"]
 }

@@ -90,7 +90,10 @@ options = {
                 userTags?: { username: string, x?: number, y?: number }[],
                 trialParams?: { graduationStrategy: "MANUAL"|"SS_PERFORMANCE" },
                 shareToFeed?: boolean, thumbOffset?: number, coverUrl?: string,
-                audioName?: string, isPaidPartnership?: boolean },
+                audioName?: string, isPaidPartnership?: boolean,
+                // REELS only (another type is refused) on a Facebook Login account; audioId from instagram_audio_search
+                reelAudio?: { audioId: string, audioType: "music"|"original_sound",
+                              title?, artist?, audioVolume?: 1-100, videoVolume?: 1-100 } },
   bluesky?:   { langs?: string[], labels?: ("sexual"|"nudity"|"porn"|"graphic-media")[],
                 replyGate?: "everyone"|"nobody"|"following"|"followers"|"mentioned",
                 disableQuotes?: boolean },
