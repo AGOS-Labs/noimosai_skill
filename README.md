@@ -10,7 +10,7 @@ Agent skills for [NoimosAI](https://noimosai.com) - AI-powered social media mark
 | [noimosai-social-trends](skills/noimosai-social-trends/) | Pull live X/TikTok/YouTube/Reddit/ad trends, benchmark your accounts, and turn winners into content      |
 | [noimosai-seo-growth](skills/noimosai-seo-growth/)     | Audit GSC, GA4, Semrush, PageSpeed, and AI Search (GEO) visibility, then ship approved content/site fixes |
 | [noimosai-mcp](skills/noimosai-mcp/)                   | Full Marketing Workspace MCP: Creative Studio, research, analytics, CRM, websites, and approved posting |
-| [noimosai-cli](skills/noimosai-cli/)                   | Terminal workflow: agent runs, direct multi-model video/image renders (Kling, Gemini Omni, Seedance)    |
+| [noimosai-cli](skills/noimosai-cli/)                   | Terminal workflow: agent runs, direct multi-model video/image renders (Muse, HappyWan, Kling, Gemini Omni, Seedance) |
 
 ## Installation
 

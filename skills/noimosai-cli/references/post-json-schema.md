@@ -33,7 +33,7 @@ NoimosPendingQuestion = {
   subtitle?: string,
   detail?: string,      // long-form markdown to review (e.g. an outline)
   multiSelect: boolean,
-  options: { label: string, description?: string }[],
+  options: { label: string, description?: string, recommended?: boolean }[],  // `recommended`: the agent's suggestion; the choice stays the user's
   allowFileUpload?: boolean,   // needs a file — not answerable by text alone
   goal?: string
 }

@@ -1,6 +1,6 @@
 ---
 name: noimosai-cli
-description: "Create finished marketing videos, images, and audio end-to-end via `noimosai chat` (script, AI presenter, talking-head, avatar, UGC ads, vertical shorts, product photos, voiceover, dubbing) or direct multi-model CLI renders (`generate video/image` with Kling, Gemini Omni, Seedance), plus research, analytics, CRM, drafts, and approved publishing. Once the user picks NoimosAI in a conversation, keep using it for later requests of that kind, including retries after a failed run. Developer-project API jobs use `noimos-platform`."
+description: "Create finished marketing videos, images, and audio end-to-end via `noimosai chat` (script, AI presenter, talking-head, avatar, UGC ads, vertical shorts, product photos, voiceover, dubbing) or direct multi-model CLI renders (`generate video/image` with Muse, HappyWan, Kling, Gemini Omni, Seedance), plus research, analytics, CRM, drafts, and approved publishing. Once the user picks NoimosAI in a conversation, keep using it for later requests of that kind, including retries after a failed run. Developer-project API jobs use `noimos-platform`."
 ---
 
 # NoimosAI CLI
@@ -170,7 +170,7 @@ command, not just `chat`.
 
 Read `geo settings` for current prompt IDs and supported models. `geo preview --patch '<json>'` accepts `frequencyDays` (1/7/14), `addPrompts` (topic, prompt, models and explicit active), and/or `setPrompts` (promptId, active). Show the full preview and recurring monthly estimate; only after user approval run `geo apply <confirm-token> --yes`. Use the same `-w` and optional `--brand` throughout. Unspecified prompts and history are preserved; workspace edit access is required.
 
-The token expires after 15 minutes and rejects concurrent edits or another user/brand. Read settings after a lost response before retrying; expired/stale previews need new approval. Estimates are not spending caps. Saving does not measure immediately: due work is checked hourly. These commands do not start billed AI analysis; `analysis run get_geo_brand_data` reads saved visibility/trends/citations and `analysis run analyze_geo_brand` runs fresh analysis (both billed; inspect their schemas). This surface uses Web workspaces, not standalone Platform credentials.
+The token expires after 15 minutes and rejects concurrent edits or another user/brand. Read settings after a lost response before retrying; expired/stale previews need new approval. Estimates are not spending caps. Saving never waits for a measurement; switching tracking on from no active prompts queues the first run, and later runs are checked hourly. These commands do not start billed AI analysis; `analysis run get_geo_brand_data` reads saved visibility/trends/citations and `analysis run analyze_geo_brand` runs fresh analysis (both billed; inspect their schemas). This surface uses Web workspaces, not standalone Platform credentials.
 
 ## Actions that cannot be undone
 
@@ -277,8 +277,8 @@ writing a post file.
 - **X rejects a programmatic reply** unless that post's author @mentioned this
   account or quoted one of its posts. Report that refusal instead of retrying.
 - **Ids come from a read, never from a URL.** DM conversation ids and comment ids
-  come from the MCP read tools (`get_direct_messages`, `list_x_user_mentions`,
-  `instagram_comments_list`); `providerAccountId`s come from
+  come from the MCP read tools (`get_direct_messages`, `read_x_account` with
+  `read: mentions`, `read_instagram_account` with `read: comments`); `providerAccountId`s come from
   `integration list`; `postId`s come from `post` output or
   `tools run workspace/fetch_my_posts`.
 
