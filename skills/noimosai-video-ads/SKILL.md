@@ -38,8 +38,8 @@ Produce publish-ready short-form marketing videos end to end—researching live 
   - When `status: "running"` is returned, poll `wait_for_chat` with the returned `executionId` until completion (do not call `creative_studio` again for the same turn, as a new call starts and bills separate work). If live status is unavailable, read saved output via `get_session_messages`.
   - If `pendingQuestions` is returned (e.g. creative direction or storyboard approval), show the options to the user and resume with `creative_studio` using the same `sessionId` and answers in `request`.
 - **Direct single-model render (CLI only, when the user wants explicit model control):**
-  - Inspect options with `noimosai model list` and `noimosai model form kling-4.0`.
-  - Estimate first with `--dry-run`, then generate via `noimosai generate video --model kling-4.0|gemini-omni-1.2-flash|seedance-2.0-mini --prompt "..." --aspect-ratio 9:16`.
+  - Inspect options with `noimosai model list` and `noimosai model form meta/muse-video-2`.
+  - Estimate first with `--dry-run`, then generate via `noimosai generate video --prompt "..." --aspect-ratio 9:16`. Without `--model` it tries Muse Video 2 first (4–30 seconds). Pass `--model <id>` from `model list` when the user names a model.
 
 ### 5. Iterate, retry, and optionally stage as social drafts
 
