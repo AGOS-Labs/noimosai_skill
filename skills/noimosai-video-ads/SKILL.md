@@ -39,7 +39,7 @@ Produce publish-ready short-form marketing videos end to end—researching live 
   - If `pendingQuestions` is returned (e.g. creative direction or storyboard approval), show the options to the user and resume with `creative_studio` using the same `sessionId` and answers in `request`.
 - **Direct single-model render (CLI only, when the user wants explicit model control):**
   - Inspect options with `noimosai model list` and `noimosai model form meta/muse-video-2`.
-  - Estimate first with `--dry-run`, then generate via `noimosai generate video --prompt "..." --aspect-ratio 9:16`. Without `--model` it tries Muse Video 2 first (4–30 seconds). Pass `--model <id>` from `model list` when the user names a model.
+  - Estimate first with `--dry-run`, then generate via `noimosai generate video --prompt "..." --aspect-ratio 9:16`. Without `--model` it tries Muse Video 2 first; `model list` shows the lengths each model takes. Pass `--model <id>` from `model list` when the user names a model.
 
 ### 5. Iterate, retry, and optionally stage as social drafts
 
